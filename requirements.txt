@@ -1,0 +1,8 @@
+# 港交所招股说明书信息提取系统 - 依赖包
+# Python 3.12.7
+
+# PDF 解析
+PyMuPDF>=1.23.0
+
+# HTTP 请求（调用内部 AI API）
+requests>=2.31.0
